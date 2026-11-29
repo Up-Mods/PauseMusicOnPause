@@ -1,14 +1,14 @@
 [versions]
-minecraft = "26.2"
+minecraft = "26.3"
 
-mod_publish_plugin = "2.2.0"
+mod_publish_plugin = "2.2.1"
 
-fabric_loom = "1.18.1"
-fabric_loader = "0.19.5"
-moddevgradle = "2.0.147"
-neoforge = "26.2.0.88"
+fabric_loom = "1.19.6"
+fabric_loader = "0.20.1"
+moddevgradle = "2.0.149"
+neoforge = "26.3.0.118"
 
-fabric_api = "0.160.0+26.2"
+fabric_api = "0.167.0+26.3"
 
 [libraries]
 minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }

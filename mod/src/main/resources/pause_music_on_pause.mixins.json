@@ -9,7 +9,8 @@
     "SoundOptionsScreenMixin",
     "details.MusicManagerMixin",
     "details.SoundEngineMixin",
-    "details.SoundManagerMixin"
+    "details.SoundManagerMixin",
+    "fixes.GuiMixin"
   ],
   "injectors": {
     "defaultRequire": 1
